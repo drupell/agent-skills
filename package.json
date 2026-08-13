@@ -1,0 +1,11 @@
+{
+  "name": "agent-skills",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Repo-level tooling for the skills in ./skills. Not published, not installed with any skill.",
+  "scripts": {
+    "test": "node tests/mermaid-loop.test.mjs",
+    "validate": "npx -y skills-ref validate ./skills/mermaid-loop"
+  }
+}
